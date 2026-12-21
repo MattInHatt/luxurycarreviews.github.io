@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Cars - Luxury Car Reviews</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Luxury Car Reviews</h1>
+        <p>Explore some of the world's most exciting cars.</p>
+
+ <nav>
+    <a href="index.html">Home</a>
+    <a href="cars.html">Cars</a>
+    <a href="compare.html">Compare</a>
+    <a href="reviewform.html">Write a Review</a>
+    <a href="signup.html">Sign Up</a>
+</nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Explore Luxury Cars</h2>
+            <p>
+                Discover luxury sports cars, supercars, hypercars and
+                American muscle cars. Select a car image to visit its
+                manufacturer's official website.
+            </p>
+        </section>
+
+        <section>
+            <h2>Find a Car</h2>
+
+            <input
+                type="text"
+                id="searchCar"
+                placeholder="Search by car name or manufacturer..."
+            >
+
+            <button onclick="searchCars()">Search</button>
+        </section>
+
+        <section>
+            <h2>Our Car Collection</h2>
+
+            <div id="carList">
+
+                <!-- McLaren -->
+                <div class="car-card">
+                    <a href="https://cars.mclaren.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/mclaren-720s.jpg" alt="McLaren 720S">
+                        <span class="image-overlay">Visit McLaren Official Website ↗</span>
+                    </a>
+                    <h3>McLaren 720S</h3>
+                    <p><strong>Manufacturer:</strong> McLaren</p>
+                    <p><strong>Engine:</strong> 4.0L Twin-Turbo V8</p>
+                </div>
+
+                <!-- Pagani -->
+                <div class="car-card">
+                    <a href="https://www.pagani.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/pagani-zonda.jpg" alt="Pagani Zonda F">
+                        <span class="image-overlay">Visit Pagani Official Website ↗</span>
+                    </a>
+                    <h3>Pagani Zonda F</h3>
+                    <p><strong>Manufacturer:</strong> Pagani</p>
+                    <p><strong>Engine:</strong> 7.3L V12</p>
+                </div>
+
+                <!-- Ferrari -->
+                <div class="car-card">
+                    <a href="https://www.ferrari.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/ferrari-488.jpg" alt="Ferrari 488 GTB">
+                        <span class="image-overlay">Visit Ferrari Official Website ↗</span>
+                    </a>
+                    <h3>Ferrari 488 GTB</h3>
+                    <p><strong>Manufacturer:</strong> Ferrari</p>
+                    <p><strong>Engine:</strong> 3.9L Twin-Turbo V8</p>
+                </div>
+
+                <!-- Koenigsegg -->
+                <div class="car-card">
+                    <a href="https://www.koenigsegg.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/koenigsegg-jesko.jpg" alt="Koenigsegg Jesko">
+                        <span class="image-overlay">Visit Koenigsegg Official Website ↗</span>
+                    </a>
+                    <h3>Koenigsegg Jesko</h3>
+                    <p><strong>Manufacturer:</strong> Koenigsegg</p>
+                    <p><strong>Engine:</strong> 5.0L Twin-Turbo V8</p>
+                </div>
+
+                <!-- Lamborghini -->
+                <div class="car-card">
+                    <a href="https://www.lamborghini.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/lamborghini-aventador.jpg" alt="Lamborghini Aventador">
+                        <span class="image-overlay">Visit Lamborghini Official Website ↗</span>
+                    </a>
+                    <h3>Lamborghini Aventador</h3>
+                    <p><strong>Manufacturer:</strong> Lamborghini</p>
+                    <p><strong>Engine:</strong> 6.5L V12</p>
+                </div>
+
+                <!-- Bugatti -->
+                <div class="car-card">
+                    <a href="https://www.bugatti.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/bugatti-chiron.jpg" alt="Bugatti Chiron">
+                        <span class="image-overlay">Visit Bugatti Official Website ↗</span>
+                    </a>
+                    <h3>Bugatti Chiron</h3>
+                    <p><strong>Manufacturer:</strong> Bugatti</p>
+                    <p><strong>Engine:</strong> 8.0L Quad-Turbo W16</p>
+                </div>
+
+                <!-- Porsche -->
+                <div class="car-card">
+                    <a href="https://www.porsche.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/porsche-911-gt3-rs.jpg" alt="Porsche 911 GT3 RS">
+                        <span class="image-overlay">Visit Porsche Official Website ↗</span>
+                    </a>
+                    <h3>Porsche 911 GT3 RS</h3>
+                    <p><strong>Manufacturer:</strong> Porsche</p>
+                    <p><strong>Engine:</strong> 4.0L Flat-Six</p>
+                </div>
+
+                <!-- Aston Martin -->
+                <div class="car-card">
+                    <a href="https://www.astonmartin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/aston-martin-valkyrie.jpg" alt="Aston Martin Valkyrie">
+                        <span class="image-overlay">Visit Aston Martin Official Website ↗</span>
+                    </a>
+                    <h3>Aston Martin Valkyrie</h3>
+                    <p><strong>Manufacturer:</strong> Aston Martin</p>
+                    <p><strong>Engine:</strong> 6.5L V12 Hybrid</p>
+                </div>
+
+                <!-- Ford -->
+                <div class="car-card">
+                    <a href="https://www.ford.com/performance/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/shelby-gt500.jpg" alt="Ford Mustang Shelby GT500">
+                        <span class="image-overlay">Visit Ford Official Website ↗</span>
+                    </a>
+                    <h3>Ford Mustang Shelby GT500</h3>
+                    <p><strong>Manufacturer:</strong> Ford</p>
+                    <p><strong>Engine:</strong> 5.2L Supercharged V8</p>
+                </div>
+
+                <!-- Dodge -->
+                <div class="car-card">
+                    <a href="https://www.dodge.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/dodge-hellcat.jpg" alt="Dodge Challenger SRT Hellcat">
+                        <span class="image-overlay">Visit Dodge Official Website ↗</span>
+                    </a>
+                    <h3>Dodge Challenger SRT Hellcat</h3>
+                    <p><strong>Manufacturer:</strong> Dodge</p>
+                    <p><strong>Engine:</strong> 6.2L Supercharged V8</p>
+                </div>
+
+                <!-- Chevrolet Corvette -->
+                <div class="car-card">
+                    <a href="https://www.chevrolet.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/corvette-z06.jpg" alt="Chevrolet Corvette Z06">
+                        <span class="image-overlay">Visit Chevrolet Official Website ↗</span>
+                    </a>
+                    <h3>Chevrolet Corvette Z06</h3>
+                    <p><strong>Manufacturer:</strong> Chevrolet</p>
+                    <p><strong>Engine:</strong> 5.5L V8</p>
+                </div>
+
+                <!-- Chevrolet Camaro -->
+                <div class="car-card">
+                    <a href="https://www.chevrolet.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="car-image-link">
+                        <img src="assets/camaro-zl1.jpg" alt="Chevrolet Camaro ZL1">
+                        <span class="image-overlay">Visit Chevrolet Official Website ↗</span>
+                    </a>
+                    <h3>Chevrolet Camaro ZL1</h3>
+                    <p><strong>Manufacturer:</strong> Chevrolet</p>
+                    <p><strong>Engine:</strong> 6.2L Supercharged V8</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Luxury Car Reviews</h2>
+        <p><a href="index.html">Home</a> | <a href="cars.html">Browse</a> | <a href="compare.html">Compare </a> | <a href="reviewform.html">Review</a> | <a href="signup.html">Sign-up</a></p>
+        <p>Last Updated: <span id="lastUpdated"></span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

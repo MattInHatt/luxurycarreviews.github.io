@@ -1,0 +1,296 @@
+/* GENERAL PAGE STYLE - used by all pages */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222222;
+}
+
+/* HEADER AND NAVIGATION - shared by all pages */
+header, footer {
+    background-color:  hsla(0, 0%, 13%, 1.0);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1, footer h2 {
+    color: orange;
+}
+
+nav a, footer a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover, footer a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+/* MAIN CONTENT AND SECTIONS - shared by all pages */
+main {
+    width: 90%;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(204, 204, 204);
+}
+
+section h2 {
+    color: #b85e0b;
+}
+
+
+/* Homepage text and car spotlight */
+.home {
+	background-color:  hsla(0, 0%, 13%, 0.1);
+	position: relative;
+    overflow: hidden;
+    height: 130px;
+    color: white;
+    text-align: center;
+}
+
+
+.home #background{
+	position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.home h1, .home p, .home nav {
+    position: relative;
+}
+
+#centered {
+	text-align: center;
+}
+
+#carSpotlight {
+    display: flex;
+	justify-content: center;
+	align-items: center;
+    flex-wrap: wrap;
+	flex-direction: column;
+	height: 350px;
+	overflow-x: auto;
+}
+
+#carSpotlight .car-card {
+	flex: 1;
+	min-width: 0;
+}
+
+ul {
+	list-style-position: inside;
+}
+
+/* COMPARISON PAGE TABLE */
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #333333;
+    color: white;
+}
+
+/* First column in the table */
+td {
+    background-color: #f2f2f2;
+}
+
+/* Links that look like buttons on the comparison page */
+.button {
+    display: inline-block;
+    background-color: #b85e0b;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #222222;
+}
+
+/* REVIEW PAGE FORM AND SIGN UP FORM */
+form {
+    width: 100%;
+}
+
+input[type="text"], textarea, input[type="email"], input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #999999;
+}
+
+input[type="range"] {
+    width: 95%;
+}
+
+input[type="button"] {
+    background-color: #b85e0b;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+}
+
+input[type="button"]:hover {
+    background-color: #222222;
+}
+
+input:focus, textarea:focus {
+    background-color: #fff2e6;
+}
+
+/* SMALL SCREEN STYLE - keeps the form and page readable on phones */
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 12px;
+    }
+
+    input[type="text"], textarea, input[type="range"], input[type="email"], input[type="password"] {
+        width: 90%;
+    }
+}
+/* CAR CATALOGUE PAGE */
+
+/* Search and car information input fields */
+input[type="url"],
+input[type="number"] {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #999999;
+}
+
+/* Search and Add Car buttons */
+button {
+    background-color: #b85e0b;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #222222;
+}
+
+/* Car catalogue display */
+#carList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual car information */
+.car-card {
+    background-color: #f2f2f2;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    width: 250px;
+}
+
+.car-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    color: #b85e0b;
+}
+
+/* CLICKABLE CAR IMAGES AND HOVER EFFECT */
+
+.car-image-link {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    height: 180px;
+    margin-bottom: 10px;
+}
+
+.car-image-link img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom the image when the mouse hovers over it */
+.car-image-link:hover img {
+    transform: scale(1.12);
+}
+
+/* Message shown over the image */
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 5px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Show the message when hovering */
+.car-image-link:hover .image-overlay,
+.car-image-link:focus-visible .image-overlay {
+    opacity: 1;
+}
+
+/* Make the car cards display neatly */
+#carList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.car-card {
+    box-sizing: border-box;
+    width: 250px;
+}
+
+/* Improve the catalogue on smaller screens */
+@media (max-width: 600px) {
+    .car-card {
+        width: 100%;
+    }
+}

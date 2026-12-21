@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Luxury Car Reviews</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header and navigation -->
+    <header>
+        <h1>Luxury Car Reviews</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="compare.html">Compare</a>
+			<a href="reviewform.html">Write a Review</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Main content of the sign up page -->
+    <main>
+        <section>
+            <h2>Sign Up to Save Your Reviews and Favorites!</h2>
+            <p>Opt-in to recive our Newsletter</p>
+        </section>
+
+        <!-- Sign-Up form -->
+        <section>
+            <h2>Create Your Account</h2>
+
+            <form>
+                <p>
+                    <label for="accountName">Name:*</label><br>
+                    <input type="text" id="accountName" name="accountName">
+                </p>
+				
+				<p>
+                    <label for="displayName">Display Name:</label><br>
+                    <input type="text" id="displayName" name="displayName">
+                </p>
+
+                <p>
+                    <label for="email">Email:*</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+				
+				<p>
+                    <label for="newsletter">Recive Monthly Newsletter</label>
+					<input type="checkbox" id="newsletter" name="newsletter">
+                </p>
+
+                <p>
+                    <label for="password">Password:*</label><br>
+                    <input type="password" id="password" name="password">
+                </p>
+
+                <p>
+                    <label for="passwordConfirm">Confirm Password:*</label><br>
+                    <input type="password" id="passwordConfirm" name="passwordConfirm">
+                </p>
+
+                <!-- This button runs the JavaScript function below. -->
+                <input type="button" value="Create Account" onclick="createAccount()">
+            </form>
+
+            <!-- JavaScript displays the confirmation here. -->
+            <p id="signupMessage"></p>
+            <p>Note: Accounts are not saved and emails are not sent by this website.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Luxury Car Reviews</h2>
+        <p><a href="index.html">Home</a> | <a href="cars.html">Browse</a> | <a href="compare.html">Compare </a> | <a href="reviewform.html">Review</a> | <a href="signup.html">Sign-up</a></p>
+        <p>Last Updated: <span id="lastUpdated"></span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

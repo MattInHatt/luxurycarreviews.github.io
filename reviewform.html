@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write a Review - Luxury Car Reviews</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header and navigation -->
+    <header>
+        <h1>Luxury Car Reviews</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="compare.html">Compare</a>
+			<a href="reviewform.html">Write a Review</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Main content of the review page -->
+    <main>
+        <section>
+            <h2>Review Your Favourite Cars and Brands</h2>
+            <p>Share your opinion and let other visitors know what you think.</p>
+        </section>
+
+        <!-- Review form -->
+        <section>
+            <h2>Write Your Review</h2>
+
+            <form>
+                <p>
+                    <label for="reviewerName">Your Name (optional):</label><br>
+                    <input type="text" id="reviewerName" name="reviewerName">
+                </p>
+
+                <p>
+                    <input type="checkbox" id="anonymous" name="anonymous">
+                    <label for="anonymous">Post Anonymously</label>
+                </p>
+
+                <p>
+                    <label for="carName">Car or Brand Name:</label><br>
+                    <input type="text" id="carName" name="carName">
+                </p>
+
+                <p>
+                    <label for="rating">Rating out of 10:</label><br>
+                    <input type="range" id="rating" name="rating" min="1" max="10" value="8">
+                </p>
+
+                <p>
+                    <label for="reviewTitle">Review Title:</label><br>
+                    <input type="text" id="reviewTitle" name="reviewTitle">
+                </p>
+
+                <p>
+                    <label for="reviewContent">Review Content:</label><br>
+                    <textarea id="reviewContent" name="reviewContent" rows="6"></textarea>
+                </p>
+
+                <!-- This button runs the JavaScript function below. -->
+                <input type="button" value="Submit Review" onclick="submitReview()">
+            </form>
+
+            <!-- JavaScript displays the confirmation here. -->
+            <p id="reviewMessage"></p>
+            <p>Note: Reviews are not saved by this website.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Luxury Car Reviews</h2>
+        <p><a href="index.html">Home</a> | <a href="cars.html">Browse</a> | <a href="compare.html">Compare </a> | <a href="reviewform.html">Review</a> | <a href="signup.html">Sign-up</a></p>
+        <p>Last Updated: <span id="lastUpdated"></span></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
